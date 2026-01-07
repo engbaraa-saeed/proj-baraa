@@ -1,0 +1,236 @@
+/* ! ضروري جداً */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* !header */
+/* !تصميم الشريط العلوي */
+header {
+  height: 95vh; /*!ارتفاع الصفحة*/
+  background-color: #181d31;
+  overflow-x: hidden;
+}
+#navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#navbar img {
+  width: 80px;
+  border-radius: 50%;
+
+  border-color: black white green red;
+  border-style: solid;
+  border-width: 3px;
+  margin: 10px 0 0 100px;
+}
+#navbar ul {
+  list-style-type: none;
+  display: flex;
+  margin-right: 100px;
+}
+/* !بدي اخلي بينهم مسافات */
+#navbar ul li {
+  margin: 10px 15px;
+}
+#navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+}
+#navbar ul li a:hover {
+  color: gold;
+  border-bottom: 2px solid gold;
+  padding-bottom: 5px;
+  transition-duration: 0.2s;
+}
+
+/* !تصميم الشريط العلوي تم الانتهاء */
+/* !رح نبدا بتنسيق المحتوى الي بالنص للصفحة */
+header .content {
+  display: flex;
+  flex-direction: column;
+
+  height: 80%;
+  margin: 0 100px;
+}
+header .content .content1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 6%;
+}
+header .content .content1 h1 {
+  font-size: 40px;
+  color: white;
+  animation: animation1;
+  animation-duration: 2s;
+}
+@keyframes animation1 {
+  0% {
+    transform: translateX(-500px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+header .content .content1 .primary-text {
+  color: #fb2576;
+  font-weight: bolder;
+  font-size: 45px;
+}
+header .content .content1 img {
+  width: 250px;
+  height: 350px;
+  border-radius: 15px;
+  opacity: 0.3;
+  cursor: pointer;
+  animation: animation2;
+  animation-duration: 2s;
+}
+
+@keyframes animation2 {
+  0% {
+    transform: translateX(500px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+header .content .content1 img:hover {
+  outline: 4px solid gold;
+  opacity: 1;
+  transition-duration: 0.8s;
+}
+
+header .btn {
+  background-color: #fb2576;
+  color: white;
+  width: fit-content;
+  padding: 15px 20px;
+  border-radius: 40px;
+  display: block;
+  margin: auto;
+  border: none;
+  font-weight: bold;
+  animation: animation3;
+  animation-duration: 2s;
+}
+
+@keyframes animation3 {
+  0% {
+    transform: translatey(500px);
+  }
+  100% {
+    transform: translatey(0);
+  }
+}
+header .btn:hover {
+  background-color: gold;
+  color: #181d31;
+
+  cursor: pointer;
+  transition-duration: 0.5s;
+}
+
+/* !انتهينا من محتوى الشاشة رح نبدأ بالفووتر ونخلص */
+footer {
+  height: 5vh;
+  background-color: gold;
+  width: 100%;
+  padding: 10px;
+  text-align: center;
+}
+
+/* !Home هيك انتهينا من ال  */
+/* !يا معلمaboutابدا في ال  */
+
+.content .content-about {
+  font-size: 30px;
+  color: white;
+}
+.content .content-about p {
+  margin-top: 15%;
+  margin-bottom: 20px;
+}
+.content-about .primary-text-about0 {
+  color: gold;
+  font-weight: bolder;
+}
+.content-about .primary-text-about1 {
+  text-decoration: underline gold;
+}
+.content-about ul {
+  list-style-type: disclosure-closed;
+}
+.content-about ul li {
+  color: #fb2576;
+  font-weight: bolder;
+}
+.content-about .primary-text-about2 {
+  color: #fb2576;
+  font-weight: bolder;
+}
+/* !about خلصنا ال  */
+/* !ابدا في الكونتاكت */
+.content-contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1%;
+}
+.content-contact .contact-info {
+  display: flex;
+  flex-direction: column;
+}
+.contact-info .addres h3,
+.contact-info .follow h3 {
+  font-size: 30px;
+  color: #fb2576;
+}
+.contact-info .addres p {
+  padding: 10px 0;
+  color: white;
+}
+.contact-info .addres p i {
+  margin-right: 10px;
+  color: gold;
+  cursor: pointer;
+}
+.contact-info .follow i {
+  color: gold;
+  font-size: 20px;
+  margin: 15px;
+}
+/* !------------ */
+form {
+  width: 40%;
+}
+form input,
+textarea {
+  width: 100%;
+  padding: 20px 15px;
+  margin: 20px 0;
+  border: none;
+  background-color: #181d31;
+  border: 2px solid #fb2576;
+}
+
+.content-contact .btn-contact {
+  padding: 10px 15px;
+  background: gold;
+  color: #181d31;
+  border-radius: 15px;
+  cursor: pointer;
+  display: block;
+  margin: auto;
+  font-weight: bold;
+}
+.btn-contact:hover {
+  background-color: #fb2576;
+  color: white;
+  transition-duration: 0.5s;
+}
